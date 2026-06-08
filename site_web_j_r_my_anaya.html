@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jérémy Anaya - Consultant Linguistique & Formateur B2B</title>
+    <!-- Tailwind CSS pour le design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts : Playfair Display (élégant) et DM Sans (accueillant) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: #44403c; /* stone-700 */
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #c2410c, #d97706); /* orange-700 to amber-600 */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Spinner pour le chargement de l'IA */
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top: 3px solid #fff;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Styles pour le rendu de l'IA */
+        .ai-content p { margin-bottom: 0.75rem; }
+        .ai-content strong { font-weight: 600; color: #1c1917; }
+        .ai-content ul { list-style-type: disc; margin-left: 1.5rem; margin-bottom: 0.75rem; }
+    </style>
+</head>
+<body class="bg-[#FAF8F5] antialiased selection:bg-orange-100 selection:text-orange-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-[#FAF8F5]/90 backdrop-blur-md z-50 border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 font-serif font-bold text-2xl tracking-tight text-stone-800">
+                    Jérémy Anaya
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-stone-600">
+                    <a href="#approche" class="hover:text-orange-700 transition-colors">Approche</a>
+                    <a href="#services" class="hover:text-orange-700 transition-colors">Services</a>
+                    <a href="#experience" class="hover:text-orange-700 transition-colors">Expérience</a>
+                    <a href="#ia-tools" class="hover:text-orange-700 transition-colors">Outils IA</a>
+                </div>
+                <a href="https://calendar.app.google/kmpc9z35veFRA22S8" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 border border-transparent rounded-full shadow-sm text-sm font-medium text-white bg-stone-800 hover:bg-stone-900 transition-colors">
+                    Prendre rendez-vous
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-16 lg:pt-48 lg:pb-24 overflow-hidden">
+        <!-- Fond chaleureux -->
+        <div class="absolute inset-0 bg-gradient-to-br from-orange-50 via-[#FAF8F5] to-amber-50/50 -z-10"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-orange-700 font-medium tracking-widest uppercase text-sm mb-6">Consultant Linguistique & Formateur B2B</p>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-stone-800 tracking-tight mb-8 leading-tight">
+                L'aisance linguistique,<br>
+                <span class="gradient-text italic">moteur de vos projets internationaux.</span>
+            </h1>
+            <p class="mt-4 max-w-2xl text-lg md:text-xl text-stone-600 mx-auto mb-10 leading-relaxed font-light">
+                J'aide vos équipes multiculturelles à interagir avec fluidité et précision. En levant les barrières linguistiques, nous faisons de la communication un véritable atout pour votre développement.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="https://calendar.app.google/kmpc9z35veFRA22S8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 border border-transparent rounded-full shadow-md text-base font-medium text-white bg-orange-700 hover:bg-orange-800 transition-all hover:scale-105">
+                    Planifier un échange (15 min)
+                    <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Barre de confiance / Réassurance B2B -->
+    <div class="border-y border-stone-200 bg-white py-5">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-center items-center gap-3 md:gap-8 text-stone-600 text-sm font-medium">
+            <span class="flex items-center"><i data-lucide="handshake" class="w-4 h-4 mr-2 text-stone-400"></i> Partenaire exclusif Infolangues</span>
+            <span class="hidden md:inline text-stone-300">|</span>
+            <span class="flex items-center"><i data-lucide="award" class="w-4 h-4 mr-2 text-orange-600"></i> Organisme certifié Qualiopi</span>
+            <span class="hidden md:inline text-stone-300">|</span>
+            <span class="flex items-center"><i data-lucide="check-circle-2" class="w-4 h-4 mr-2 text-emerald-600"></i> Éligible financements OPCO Atlas, CPF, FSE+</span>
+        </div>
+    </div>
+
+    <!-- Approche Section -->
+    <section id="approche" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mb-6">Une approche ancrée dans votre réalité</h2>
+                <p class="text-lg text-stone-600 leading-relaxed">
+                    Le bassin de Sophia Antipolis attire des professionnels du monde entier. Pour réussir vos projets internationaux et intégrer efficacement vos talents, la langue doit être un pont, jamais un obstacle.
+                </p>
+                <p class="text-lg text-stone-600 mt-4 leading-relaxed">
+                    Je conçois des parcours de formation sur mesure, pensés pour répondre à vos exigences professionnelles :
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-[#FAF8F5] rounded-2xl p-8 border border-stone-100 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-orange-600 mb-6 border border-stone-100">
+                        <i data-lucide="target" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-800 mb-3">Pratique et concret</h3>
+                    <p class="text-stone-600 leading-relaxed">Des contenus directement applicables à vos situations métiers quotidiennes.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-[#FAF8F5] rounded-2xl p-8 border border-stone-100 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-amber-600 mb-6 border border-stone-100">
+                        <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-800 mb-3">Flexible</h3>
+                    <p class="text-stone-600 leading-relaxed">Un format hybride (présentiel et distanciel) qui s'adapte parfaitement à vos plannings.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-[#FAF8F5] rounded-2xl p-8 border border-stone-100 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-rose-600 mb-6 border border-stone-100">
+                        <i data-lucide="pie-chart" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-800 mb-3">Financements sécurisés</h3>
+                    <p class="text-stone-600 leading-relaxed">Grâce à mon partenariat avec Infolangues (certifié Qualiopi), bénéficiez d'un accompagnement expert dans la mobilisation de vos budgets (OPCO Atlas, CPF).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-[#FAF8F5]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mb-16 text-center">Mes services d'accompagnement</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-stone-100 hover:border-orange-200 transition-colors group">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center text-orange-600 mr-5 group-hover:bg-orange-600 group-hover:text-white transition-colors">
+                            <i data-lucide="globe" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-stone-800">Français Langue Étrangère</h3>
+                    </div>
+                    <p class="text-stone-600 leading-relaxed text-lg">
+                        Facilitez le quotidien et l'intégration de vos collaborateurs internationaux (et de leurs familles) sur la Côte d'Azur. Un levier essentiel pour les fidéliser durablement.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-stone-100 hover:border-amber-200 transition-colors group">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center text-amber-600 mr-5 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-stone-800">Espagnol des Affaires</h3>
+                    </div>
+                    <p class="text-stone-600 leading-relaxed text-lg">
+                        Développez vos activités sur les marchés hispanophones avec assurance, grâce à l'accompagnement d'un formateur bilingue natif franco-mexicain.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-stone-100 hover:border-rose-200 transition-colors group">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-rose-50 rounded-xl flex items-center justify-center text-rose-600 mr-5 group-hover:bg-rose-600 group-hover:text-white transition-colors">
+                            <i data-lucide="building" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-stone-800">Projets Multilingues</h3>
+                    </div>
+                    <p class="text-stone-600 leading-relaxed text-lg">
+                        Besoin de déployer d'autres langues (Anglais, etc.) ? En partenariat avec <strong>Infolangues</strong>, acteur historique certifié Qualiopi, je coordonne l'ensemble de vos plans de formation.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-stone-100 hover:border-stone-300 transition-colors group">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center text-stone-600 mr-5 group-hover:bg-stone-700 group-hover:text-white transition-colors">
+                            <i data-lucide="mic" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-stone-800">Interprétation & Traduction</h3>
+                    </div>
+                    <p class="text-stone-600 leading-relaxed text-lg">
+                        Garantissez la parfaite compréhension de vos échanges lors de vos négociations commerciales ou de vos événements stratégiques.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mb-6 text-center">L'exigence de l'expérience</h2>
+            <p class="text-lg text-stone-600 text-center mb-16 font-light">Mon expertise s'est forgée sur le terrain et à la tête d'institutions internationales reconnues.</p>
+            
+            <div class="space-y-10 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-stone-200 before:to-transparent">
+                
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-orange-100 text-orange-700 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="landmark" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-[#FAF8F5] border border-stone-100 shadow-sm">
+                        <h4 class="text-xl font-bold text-stone-800">Direction d'Institution</h4>
+                        <p class="mt-2 text-stone-600 leading-relaxed">Ancien directeur d'une Alliance Française au Mexique, avec la responsabilité de la gestion pédagogique de près de 200 étudiants.</p>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-amber-100 text-amber-700 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="briefcase" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-[#FAF8F5] border border-stone-100 shadow-sm">
+                        <h4 class="text-xl font-bold text-stone-800">Missions Diplomatiques</h4>
+                        <p class="mt-2 text-stone-600 leading-relaxed">Missions régulières d'interprétation pour l'Ambassade de France au Mexique et l'Institut Français d'Amérique Latine.</p>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-rose-100 text-rose-700 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="award" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-[#FAF8F5] border border-stone-100 shadow-sm">
+                        <h4 class="text-xl font-bold text-stone-800">Évaluation Officielle</h4>
+                        <p class="mt-2 text-stone-600 leading-relaxed">Examinateur-correcteur officiel (DELF/DALF) garantissant une évaluation rigoureuse et certifiée du niveau de vos équipes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Gemini AI Interactive Tools -->
+    <section id="ia-tools" class="py-24 bg-gradient-to-b from-white to-orange-50/30 border-t border-stone-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block py-1 px-3 rounded-full bg-orange-100 text-orange-800 text-sm font-semibold tracking-wide mb-4">
+                    Expérience Interactive
+                </span>
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mb-6 font-serif">Testez la valeur d'une communication maîtrisée</h2>
+                <p class="text-lg text-stone-600 leading-relaxed font-light">
+                    Utilisez ces outils propulsés par l'Intelligence Artificielle pour formuler vos e-mails professionnels ou structurer rapidement l'intégration de vos équipes.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Tool 1: Email Generator -->
+                <div class="bg-white p-8 rounded-3xl shadow-md border border-stone-200 relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+                        <i data-lucide="sparkles" class="w-32 h-32 text-orange-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-stone-800 mb-2 font-serif flex items-center relative z-10">
+                        <i data-lucide="mail" class="w-6 h-6 mr-3 text-orange-600"></i> Assistant E-mail B2B
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-6 relative z-10">Saisissez une idée rapide, nous la transformons en un e-mail parfait pour vos interlocuteurs étrangers.</p>
+                    
+                    <div class="space-y-4 relative z-10 flex-grow flex flex-col">
+                        <div>
+                            <label for="emailInput" class="block text-sm font-medium text-stone-700 mb-1">Votre message brut :</label>
+                            <textarea id="emailInput" rows="3" class="w-full rounded-xl border border-stone-300 shadow-sm focus:border-orange-500 focus:ring-orange-500 bg-stone-50 p-3 text-sm" placeholder="Ex: Dire au client espagnol que le projet est en retard mais sera livré vendredi. M'excuser poliment."></textarea>
+                        </div>
+                        <div>
+                            <label for="emailLang" class="block text-sm font-medium text-stone-700 mb-1">Langue cible :</label>
+                            <select id="emailLang" class="w-full rounded-xl border border-stone-300 shadow-sm focus:border-orange-500 focus:ring-orange-500 bg-stone-50 p-3 text-sm">
+                                <option value="Espagnol (Affaires)">Espagnol (Affaires)</option>
+                                <option value="Français (Soutenu)">Français (Soutenu)</option>
+                                <option value="Anglais (Professionnel)">Anglais (Professionnel)</option>
+                            </select>
+                        </div>
+                        <div class="mt-auto pt-4">
+                            <button id="btnEmail" onclick="handleEmailGeneration()" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-medium text-white bg-stone-800 hover:bg-stone-900 transition-colors">
+                                <span id="btnEmailText">Rédiger l'e-mail</span>
+                            </button>
+                        </div>
+                        
+                        <div id="emailResultBox" class="hidden mt-4 bg-stone-50 p-5 rounded-xl border border-stone-200">
+                            <div class="flex justify-between items-center mb-3 border-b border-stone-200 pb-2">
+                                <span class="text-xs font-bold text-orange-700 uppercase tracking-wider">Proposition générée</span>
+                                <button onclick="copyText('emailResultContent')" class="text-stone-400 hover:text-stone-700 transition-colors" title="Copier le texte">
+                                    <i data-lucide="copy" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                            <div id="emailResultContent" class="text-sm text-stone-700 ai-content leading-relaxed whitespace-pre-wrap"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool 2: Diagnostic HR -->
+                <div class="bg-white p-8 rounded-3xl shadow-md border border-stone-200 relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+                        <i data-lucide="briefcase" class="w-32 h-32 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-stone-800 mb-2 font-serif flex items-center relative z-10">
+                        <i data-lucide="search" class="w-6 h-6 mr-3 text-amber-600"></i> Pré-Diagnostic RH
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-6 relative z-10">Décrivez la situation de votre équipe, recevez une recommandation linguistique structurée.</p>
+                    
+                    <div class="space-y-4 relative z-10 flex-grow flex flex-col">
+                        <div>
+                            <label for="diagInput" class="block text-sm font-medium text-stone-700 mb-1">Le défi de votre entreprise :</label>
+                            <textarea id="diagInput" rows="5" class="w-full rounded-xl border border-stone-300 shadow-sm focus:border-amber-500 focus:ring-amber-500 bg-stone-50 p-3 text-sm" placeholder="Ex: Nous venons de recruter 5 ingénieurs étrangers à Sophia Antipolis. Ils parlent anglais mais ont besoin de français pour s'intégrer dans la vie locale et au bureau."></textarea>
+                        </div>
+                        
+                        <div class="mt-auto pt-4">
+                            <button id="btnDiag" onclick="handleDiagGeneration()" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-medium text-white bg-stone-800 hover:bg-stone-900 transition-colors">
+                                <span id="btnDiagText">Analyser la situation</span>
+                            </button>
+                        </div>
+
+                        <div id="diagResultBox" class="hidden mt-4 bg-stone-50 p-5 rounded-xl border border-stone-200">
+                            <div class="flex justify-between items-center mb-3 border-b border-stone-200 pb-2">
+                                <span class="text-xs font-bold text-amber-700 uppercase tracking-wider">Recommandation d'Expert</span>
+                            </div>
+                            <div id="diagResultContent" class="text-sm text-stone-700 ai-content leading-relaxed"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section id="contact" class="py-24 bg-stone-900 text-stone-100 text-center relative overflow-hidden">
+        <!-- Décoration de fond subtile -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-orange-500 rounded-full mix-blend-screen filter blur-3xl opacity-30"></div>
+            <div class="absolute top-1/2 right-1/4 w-96 h-96 bg-amber-500 rounded-full mix-blend-screen filter blur-3xl opacity-30"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 font-serif text-white">Faisons le point sur vos besoins</h2>
+            <p class="text-xl text-stone-300 mb-10 leading-relaxed font-light">
+                Chaque entreprise a des enjeux uniques. Planifions un premier échange en visioconférence pour cibler vos attentes et identifier les solutions les plus pertinentes pour vos équipes.
+            </p>
+            <a href="https://calendar.app.google/kmpc9z35veFRA22S8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-10 py-4 rounded-full shadow-xl text-lg font-medium text-stone-900 bg-[#FAF8F5] hover:bg-white hover:scale-105 transition-all duration-300">
+                <i data-lucide="calendar" class="mr-3 w-5 h-5 text-orange-600"></i>
+                Planifier un échange de 15 minutes
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 py-12 text-center text-stone-400">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="font-serif text-2xl text-stone-300 mb-4">Jérémy Anaya</div>
+            <p class="mb-2 font-medium">Consultant Linguistique & Formateur B2B</p>
+            <p class="text-sm font-light mb-4">Basé à Valbonne (06560), interventions sur Sophia Antipolis et en visioconférence.</p>
+            <p class="text-xs text-stone-500 border-t border-stone-800 pt-4 mt-4 inline-block">
+                Interventions en partenariat avec Infolangues - Organisme de formation certifié Qualiopi
+            </p>
+        </div>
+    </footer>
+
+    <!-- Logic API Gemini -->
+    <script>
+        lucide.createIcons();
+
+        // L'environnement fournira la clé au moment de l'exécution
+        const apiKey = ""; 
+
+        // Fonction générique pour gérer le backoff exponentiel des appels API
+        async function fetchWithRetry(url, options, maxRetries = 5) {
+            let delay = 1000;
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (!response.ok) {
+                        throw new Error(`Erreur HTTP: ${response.status}`);
+                    }
+                    return await response.json();
+                } catch (error) {
+                    if (i === maxRetries - 1) throw error;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    delay *= 2;
+                }
+            }
+        }
+
+        // Appel principal à l'API Gemini
+        async function callGeminiAPI(prompt) {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const options = {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    contents: [{ parts: [{ text: prompt }] }],
+                    systemInstruction: { parts: [{ text: "Tu es Jérémy Anaya, un consultant linguistique B2B expert. Réponds en français de manière directe, professionnelle et élégante." }] }
+                })
+            };
+
+            try {
+                const data = await fetchWithRetry(url, options);
+                return data.candidates?.[0]?.content?.parts?.[0]?.text || "Erreur de génération du contenu.";
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                return "Désolé, une erreur technique est survenue. Veuillez réessayer ultérieurement.";
+            }
+        }
+
+        // Formater le texte Markdown (très basique pour l'affichage)
+        function formatMarkdown(text) {
+            return text
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                .replace(/\n/g, '<br>');
+        }
+
+        // Gestionnaire Email
+        async function handleEmailGeneration() {
+            const input = document.getElementById('emailInput').value.trim();
+            const lang = document.getElementById('emailLang').value;
+            const btn = document.getElementById('btnEmail');
+            const btnText = document.getElementById('btnEmailText');
+            const resultBox = document.getElementById('emailResultBox');
+            const resultContent = document.getElementById('emailResultContent');
+
+            if (!input) return;
+
+            // État de chargement
+            btn.disabled = true;
+            btnText.innerHTML = `Génération en cours <div class="spinner"></div>`;
+            resultBox.classList.add('hidden');
+
+            const prompt = `Rédige un e-mail professionnel parfait en ${lang} basé sur l'instruction suivante : "${input}". L'e-mail doit être direct, poli, avec un ton adapté au monde des affaires B2B. Ne fournis aucune autre explication, donne uniquement le corps de l'e-mail.`;
+
+            const result = await callGeminiAPI(prompt);
+
+            // Affichage du résultat
+            resultContent.innerHTML = formatMarkdown(result);
+            resultBox.classList.remove('hidden');
+            
+            // Restauration du bouton
+            btn.disabled = false;
+            btnText.innerText = "Rédiger un autre e-mail";
+        }
+
+        // Gestionnaire Diagnostic
+        async function handleDiagGeneration() {
+            const input = document.getElementById('diagInput').value.trim();
+            const btn = document.getElementById('btnDiag');
+            const btnText = document.getElementById('btnDiagText');
+            const resultBox = document.getElementById('diagResultBox');
+            const resultContent = document.getElementById('diagResultContent');
+
+            if (!input) return;
+
+            // État de chargement
+            btn.disabled = true;
+            btnText.innerHTML = `Analyse en cours <div class="spinner"></div>`;
+            resultBox.classList.add('hidden');
+
+            const prompt = `Un prospect RH ou Dirigeant décrit le défi suivant : "${input}". Rédige un diagnostic éclair (3 paragraphes courts maximum). Analyse brièvement le besoin, conseille une approche linguistique adaptée (ex: FLE, blended learning), et rappelle délicatement que ce type de projet peut bénéficier de financements comme l'OPCO Atlas ou le CPF grâce à notre certification Qualiopi via Infolangues. Garde un ton orienté solutions et partenariat.`;
+
+            const result = await callGeminiAPI(prompt);
+
+            // Affichage du résultat
+            resultContent.innerHTML = formatMarkdown(result);
+            resultBox.classList.remove('hidden');
+            
+            // Restauration du bouton
+            btn.disabled = false;
+            btnText.innerText = "Nouvelle analyse";
+        }
+
+        // Fonction pour copier dans le presse-papier
+        function copyText(elementId) {
+            const content = document.getElementById(elementId).innerText;
+            const el = document.createElement('textarea');
+            el.value = content;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            
+            // Feedback visuel rapide
+            const btn = event.currentTarget;
+            const originalHtml = btn.innerHTML;
+            btn.innerHTML = '<i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>';
+            lucide.createIcons();
+            setTimeout(() => {
+                btn.innerHTML = originalHtml;
+                lucide.createIcons();
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
